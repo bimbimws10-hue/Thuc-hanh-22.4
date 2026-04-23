@@ -11,7 +11,7 @@
 
 
 ## Video Demo
-<video controls src="Video-1.mp4" title="Title"></video>
+[Ấn vào liên kết này để xem video demo của em ạ!] https://drive.google.com/file/d/1Qr95TidaAKUyApoCORFkMU7NfOheA_Ly/view?usp=sharing
 
 
 ## Hình ảnh Demo
