@@ -1,50 +1,25 @@
-# Welcome to your Expo app 👋
+# Thuchanh22.04
+## Thông tin sinh viên
+- Họ tên: Lại Ngọc Anh
+- Mã SV: 23810310430
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
-## Get started
+## Hướng dẫn chạy app
+1. Clone repo này về máy: `git clone https://github.com/bimbimws10-hue/Thuc-hanh-22.4.git`
+2. Cài đặt dependencies: `npm install` (hoặc `yarn install`)
+3. Chạy app: `npm start` (hoặc `npx expo start` / `react-native run-android`)
 
-1. Install dependencies
 
-   ```bash
-   npm install
-   ```
+## Video Demo
+<video controls src="Video-1.mp4" title="Title"></video>
 
-2. Start the app
 
-   ```bash
-   npx expo start
-   ```
+## Hình ảnh Demo
+![alt text](Onboarding.png)
 
-In the output, you'll find options to open the app in a
+![alt text](Home.png) 
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+![alt text](Detail_Item1.png) 
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+![alt text](Detail_Item2.png)
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
